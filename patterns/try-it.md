@@ -16,7 +16,7 @@ You need your resume, or any description of work you have done, and a pen.
 
 **3. Quote or drop.** Underline the exact words that show it. No underline, no claim.
 
-**4. Let lines be empty.** A made-up line like "Proficient in spreadsheets" is a tool. It gets nothing. In our first big pass, about 62% of items were correctly left empty.
+**4. Let lines be empty.** A made-up line like "Proficient in spreadsheets" is a tool. It gets nothing. In our first big pass, about 62% of items were left empty.
 
 **5. Describe the strays.** A line shows a real pattern that is not on your list? Write one plain sentence about it. No fancy title yet.
 

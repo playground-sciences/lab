@@ -24,7 +24,7 @@ We struck it and reran with definitions. The same big model went from 0.021 to 0
 
 ## The small trained model lost
 
-Next we fine-tuned a 4-billion-parameter model on 1,345 examples we labelled. Against the best fair baseline it roughly tied on long posts, 0.349 to 0.363, and fell apart on short items, 0.128 to 0.606.
+Next we fine-tuned a 4-billion-parameter model on 1,345 labelled examples. Against the best fair baseline it roughly tied on long posts, 0.349 to 0.363, and fell apart on short items, 0.128 to 0.606.
 
 It learned the shape of the input, not the content. On one slice of short items it answered "nothing here" 47 times out of 94. On one slice of long posts, 0 out of 48.
 

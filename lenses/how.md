@@ -22,9 +22,9 @@ The idea: keep one base model and clip on small add-ons called adapters, one per
 | Retrieval | The receipts: it looks up real source text, so an answer can point at where it came from. |
 | Test loop | The observer: it scores the output and says keep or fix. |
 
-Two rules ride along, as the design for future work. Private or sensitive data never goes into an adapter; that kind of lens gets retrieval only. And nothing learned is switched on until a person approves it. The one add-on trained so far used a pattern list that included its owner's own map; it is not published.
+Two rules ride along, as the design for future work. Private or sensitive data never goes into an adapter; that kind of lens gets retrieval only. And nothing learned is switched on until a person approves it. The add-ons trained so far (two runs, one job) used a pattern list that included its owner's own map; they are not published.
 
-One piece of this has scores: a single trained add-on, for one job. They are not flattering. See [`scores.md`](scores.md).
+One piece of this has scores: the trained add-ons, for one job. They are not flattering. See [`scores.md`](scores.md).
 
 ## 3. Lenses on a project or product
 

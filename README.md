@@ -4,7 +4,7 @@
 
 An open lab for one question: **what can a small computer at home learn from your own stuff, and how do you check that it got it right?**
 
-Your notes, photos, old projects and chats are a pile of data about you. We build recipes for turning that pile into something useful, tests that say whether it worked, and benchmarks that say what hardware it takes. Then we plan to give the recipes away.
+Your notes, photos, old projects and chats are a pile of data about you. We build recipes for turning that pile into something useful, tests that say whether it worked, and benchmarks that measure how fast a graphics card reads and writes. Then we plan to give the recipes away.
 
 ## Seven branches
 

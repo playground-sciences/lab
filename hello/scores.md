@@ -19,7 +19,7 @@ So we ran Part A by itself, documents only, for the one person whose map already
 | Known patterns recovered from documents alone | 34 of 78 (0.436) |
 | Made-up quotes | 0 |
 
-**Read 0.436 as a ceiling, not an average.** That resume had been rewritten after the map existed, so it already spoke the map's language. A resume written the normal way, by someone who has never seen a pattern list, should recover less. We have not measured how much less.
+**Read 0.436 as a ceiling, not an average.** That resume came from a tool the founder built: it takes his 78 patterns and a job description and tailors the resume to the job. So it already spoke the map's language. A resume written the normal way, by someone who has never seen a pattern list, should recover less. We have not measured how much less.
 
 What the number changed:
 

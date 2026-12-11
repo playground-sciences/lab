@@ -15,7 +15,7 @@ First pass, five cards. Model: Qwen3.5-9B, 4-bit, run by llama.cpp and vLLM (two
 ## What the table shows
 
 - The engine changes the answer. vLLM reads faster on the PRO 4500; llama.cpp does on the Titan RTX.
-- Idle power does not follow size: A4000 17.15 watts, Titan RTX 2.53.
+- Idle power varies a lot: 17.15 watts down to 2.53. The two highest readings came from one machine holding two cards, so it may be the machine, not the card.
 - Sixteen people at once on the PRO 4500 (vLLM) each get 1.78 pages a minute.
 
 ## Read this before quoting a number
