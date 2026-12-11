@@ -2,12 +2,14 @@
 
 # Playground Sciences
 
-**An open lab for playing with your own data.**
+**Your data is a playground. We help you write the rules of the sandbox.**
 
-Your notes, photos, old projects and chats are a pile of data about you. Data is fun. We write formulas and methods for playing with it on a small computer at home.
+**The sand** is yours: notes, photos, old projects, chats.
 
-**What we make.** Formulas: step-by-step recipes for turning a pile into something useful. Tests that say whether a formula worked. Benchmarks that measure how fast a graphics card reads and writes.
+**The rules** are formulas, plain steps anyone can follow.
 
-**How we work.** The method goes out and your data stays home. We write down our misses with the score.
+**The scoreboard** is a test that says whether a formula worked. We post our misses too.
 
-**It is early.** Most pages are drafts. Start at the [lab](https://github.com/playground-sciences/lab), pick a branch, and tell us what you would try.
+**The fence** is your front door. The method goes out; the data stays home.
+
+We are early and most pages are drafts. Come dig in the [lab](https://github.com/playground-sciences/lab).
