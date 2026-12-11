@@ -1,11 +1,13 @@
-*Draft. For the org profile, kept in a separate `.github` repo. Not live.*
+*Text for the org profile page.*
 
 # Playground Sciences
 
-**An open lab.** We ask one question: what can a small computer at home learn from your own stuff, and how do you check that it got it right?
+**An open lab for playing with your own data.**
 
-**What we study.** Recipes for turning a pile of notes and old work into something useful, tests that say whether it worked, and benchmarks that say what hardware it takes.
+Your notes, photos, old projects and chats are a pile of data about you. Data is fun. We write formulas and methods for playing with it on a small computer at home.
+
+**What we make.** Formulas: step-by-step recipes for turning a pile into something useful. Tests that say whether a formula worked. Benchmarks that measure how fast a graphics card reads and writes.
 
 **How we work.** The method goes out and your data stays home. We write down our misses with the score.
 
-**It is early.** Most pages are drafts. Start at the main repo, read a branch, and tell us what you would try.
+**It is early.** Most pages are drafts. Start at the [lab](https://github.com/playground-sciences/lab), pick a branch, and tell us what you would try.
