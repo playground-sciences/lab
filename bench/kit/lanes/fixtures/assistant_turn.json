@@ -1,0 +1,1312 @@
+{
+ "note": "SYNTHETIC fixture. No real captured request body was used; only counts were available (a translator log said 'kept 44 of 173 tools (59477 bytes)'). Shape matched to those counts: 44 tools, tools array = 59477 bytes compact JSON, system block = 70000 bytes (about 70 KB), 2 messages. All names and text are generated filler; no user content. Built by make_assistant_fixture.py.",
+ "system": "You are the in-app assistant. Follow these rules exactly.\nRule 1. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 2. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 3. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 4. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 5. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 6. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 7. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 8. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 9. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 10. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 11. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 12. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 13. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 14. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 15. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 16. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 17. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 18. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 19. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 20. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 21. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 22. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 23. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 24. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 25. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 26. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 27. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 28. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 29. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 30. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 31. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 32. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 33. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 34. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 35. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 36. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 37. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 38. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 39. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 40. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 41. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 42. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 43. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 44. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 45. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 46. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 47. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 48. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 49. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 50. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 51. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 52. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 53. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 54. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 55. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 56. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 57. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 58. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 59. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 60. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 61. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 62. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 63. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 64. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 65. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 66. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 67. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 68. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 69. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 70. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 71. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 72. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 73. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 74. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 75. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 76. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 77. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 78. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 79. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 80. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 81. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 82. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 83. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 84. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 85. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 86. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 87. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 88. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 89. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 90. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 91. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 92. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 93. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 94. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 95. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 96. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 97. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 98. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 99. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 100. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 101. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 102. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 103. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 104. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 105. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 106. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 107. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 108. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 109. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 110. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 111. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 112. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 113. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 114. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 115. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 116. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 117. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 118. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 119. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 120. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 121. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 122. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 123. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 124. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 125. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 126. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 127. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 128. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 129. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 130. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 131. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 132. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 133. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 134. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 135. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 136. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 137. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 138. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 139. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 140. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 141. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 142. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 143. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 144. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 145. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 146. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 147. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 148. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 149. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 150. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 151. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 152. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 153. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 154. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 155. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 156. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 157. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 158. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 159. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 160. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 161. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 162. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 163. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 164. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 165. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 166. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 167. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 168. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 169. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 170. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 171. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 172. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 173. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 174. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 175. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 176. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 177. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 178. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 179. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 180. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 181. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 182. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 183. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 184. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 185. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 186. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 187. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 188. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 189. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 190. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 191. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 192. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 193. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 194. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 195. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 196. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 197. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 198. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 199. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 200. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 201. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 202. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 203. When the person asks for something that needs their documents, projects or messages, look first with a search or list tool, read the item you need, and only then answer. Keep answers short and plain. Never invent identifiers. If a tool call fails, say so once and offer one next step. Do not repeat the person's request back to them. \nRule 204. When ",
+ "tools": [
+  {
+   "type": "function",
+   "function": {
+    "name": "list_document_00",
+    "description": "List a document. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the document, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "read_channel_01",
+    "description": "Read a channel. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the channel, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "create_file_02",
+    "description": "Create a file. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the file, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the file."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the file."
+      }
+     },
+     "required": [
+      "title"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "update_member_03",
+    "description": "Update a member. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the member, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the member."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the member."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "delete_report_04",
+    "description": "Delete a report. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the report, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "search_task_05",
+    "description": "Search a task. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the task, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "move_calendar_event_06",
+    "description": "Move a calendar event. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the calendar_event, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "share_notification_07",
+    "description": "Share a notification. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the notification, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "list_report_08",
+    "description": "List a report. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the report, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "read_task_09",
+    "description": "Read a task. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the task, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "create_calendar_event_10",
+    "description": "Create a calendar event. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the calendar_event, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the calendar_event."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the calendar_event."
+      }
+     },
+     "required": [
+      "title"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "update_notification_11",
+    "description": "Update a notification. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the notification, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the notification."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the notification."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "delete_attachment_12",
+    "description": "Delete a attachment. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the attachment, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "search_comment_13",
+    "description": "Search a comment. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the comment, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "move_company_14",
+    "description": "Move a company. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the company, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "share_template_15",
+    "description": "Share a template. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the template, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "list_attachment_16",
+    "description": "List a attachment. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the attachment, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "read_comment_17",
+    "description": "Read a comment. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the comment, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "create_company_18",
+    "description": "Create a company. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the company, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the company."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the company."
+      }
+     },
+     "required": [
+      "title"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "update_template_19",
+    "description": "Update a template. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the template, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the template."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the template."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "delete_note_20",
+    "description": "Delete a note. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the note, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "search_folder_21",
+    "description": "Search a folder. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the folder, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "move_contact_22",
+    "description": "Move a contact. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the contact, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "share_view_23",
+    "description": "Share a view. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the view, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "list_note_24",
+    "description": "List a note. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the note, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "read_folder_25",
+    "description": "Read a folder. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the folder, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "create_contact_26",
+    "description": "Create a contact. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the contact, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the contact."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the contact."
+      }
+     },
+     "required": [
+      "title"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "update_view_27",
+    "description": "Update a view. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the view, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the view."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the view."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "delete_draft_28",
+    "description": "Delete a draft. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the draft, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "search_project_29",
+    "description": "Search a project. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the project, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "move_message_30",
+    "description": "Move a message. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the message, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "share_tag_31",
+    "description": "Share a tag. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the tag, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "list_draft_32",
+    "description": "List a draft. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the draft, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "read_project_33",
+    "description": "Read a project. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the project, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "create_message_34",
+    "description": "Create a message. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the message, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the message."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the message."
+      }
+     },
+     "required": [
+      "title"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "update_tag_35",
+    "description": "Update a tag. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the tag, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the tag."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the tag."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "delete_link_36",
+    "description": "Delete a link. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the link, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "search_document_37",
+    "description": "Search a document. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the document, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "move_channel_38",
+    "description": "Move a channel. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the channel, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "share_file_39",
+    "description": "Share a file. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the file, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "list_link_40",
+    "description": "List a link. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the link, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "query"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "read_document_41",
+    "description": "Read a document. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the document, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "create_channel_42",
+    "description": "Create a channel. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the channel, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the channel."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the channel."
+      }
+     },
+     "required": [
+      "title"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "update_file_43",
+    "description": "Update a file. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeeds. Results are returned as structured text and may be truncated when large. Ask the person before any call that removes or shares content. Use this tool when the person asks to work with this kind of item. Arguments are validated before the call runs, identifiers must come from an earlier result, and nothing is changed unless the call succeed",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "description": "Identifier of the file, copied from an earlier result."
+      },
+      "query": {
+       "type": "string",
+       "description": "Free text to match against titles and bodies."
+      },
+      "limit": {
+       "type": "integer",
+       "description": "Maximum number of results, 1 to 50."
+      },
+      "title": {
+       "type": "string",
+       "description": "Title for the file."
+      },
+      "content": {
+       "type": "string",
+       "description": "Body text for the file."
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  }
+ ],
+ "user_messages": [
+  "Find my notes about the quarterly planning meeting and tell me what is in them.",
+  "Create a new task called follow up with the vendor and put it in the current project.",
+  "What did I comment on yesterday?",
+  "Open the newest draft and summarise it in two lines.",
+  "Share the budget document with the finance channel.",
+  "Search for anything mentioning the move to the new office.",
+  "List my open tasks.",
+  "Read the template called weekly report.",
+  "Who is on the project team?",
+  "Add a note to the vendor contact saying I called today.",
+  "Delete the draft I made by mistake.",
+  "Move the planning folder under archive.",
+  "Show me the latest message in the general channel.",
+  "Update the title of the report to Final Report.",
+  "Find the attachment from last week's email.",
+  "Search comments for the word deadline.",
+  "What is on my calendar tomorrow?",
+  "Link the budget document to the planning project.",
+  "Tag the contract file as signed.",
+  "Hello, what can you do?"
+ ]
+}

@@ -1,0 +1,18 @@
+# private working notes, never pushed
+gather/
+
+# local junk
+__pycache__/
+*.pyc
+.local/
+.env*
+.DS_Store
+*.swp
+
+# bench run output: holds host names and card serials until scrubbed
+bench/kit/models/
+bench/kit/pools/
+bench/kit/raw/
+bench/kit/rows/
+bench/kit/scrubbed/
+bench/kit/vllm-cache-uniform/
